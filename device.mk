@@ -63,6 +63,7 @@ PRODUCT_PACKAGES += \
     libbluetooth_audio_session
 
 # Bootanimation
+TARGET_BOOTANIMATION_HALF_RES := true
 TARGET_SCREEN_WIDTH := 720
 
 # Camera
