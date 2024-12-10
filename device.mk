@@ -12,6 +12,9 @@ $(call inherit-product, $(SRC_TARGET_DIR)/product/developer_gsi_keys.mk)
 # Call proprietary blob setup
 $(call inherit-product, vendor/realme/RMX2020/RMX2020-vendor.mk)
 
+# BCR
+$(call inherit-product, vendor/bcr/bcr.mk)
+
 # IMS
 $(call inherit-product, vendor/realme/RMX2020-ims/RMX2020-ims.mk)
 
