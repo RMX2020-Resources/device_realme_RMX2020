@@ -106,8 +106,10 @@ void init_operator_name_properties() {
         if (operator_name == "114") {
             property_override("persist.vendor.fingerprint.available", "false");
             set_device_props("RMX2027", "RMX2027", "RMX2027", "RMX2027");
+            property_override("ro.product.marketname", "Realme C3");
         } else {
             property_override("persist.vendor.fingerprint.available", "true");
+            property_override("ro.product.marketname", "Realme C3 / Narzo 10A");
         }
     }
     else {
